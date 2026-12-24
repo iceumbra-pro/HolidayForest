@@ -90,7 +90,7 @@ Built purely with native **Swift, SwiftUI, AppKit, and ServiceManagement** (zero
 - **Hidden surprises & easter eggs:** keep an eye on clear starry nights for **perching owls**, a **mysterious distant silhouette**, **slow blinking airplanes**, **vanishing glowing stars**, **independent shooting stars**, and **friendly UFO visitors** carrying playful holiday treats behind their round portholes!
 - **Smart weather & day/night modes:** switch between **Night / Day** and **Clear / Snowy** with 3 snow intensity levels (**Light, Medium, Heavy**). Clear-night sky visitors appear only under clear night skies; Santa and forest animals visit in every mode.
 - **Flexible story pacing:** toggle the Holiday Forest characters on or off, or smoothly scale the full cycle from **12 minutes** (Maximum, great for watching the full cartoon with family) to **12 hours** (Minimum, subtle surprises throughout the day).
-- **Menu bar & fullscreen screensaver:** live desktop wallpaper toggle, **fullscreen screensaver (`Cmd+F`)** to turn your Mac into a cozy holiday window, 3 live languages (EN/UK/RU), optional Launch at Login (off by default), and optional GitHub Releases update checks.
+- **Menu bar & fullscreen screensaver:** live desktop wallpaper toggle, **fullscreen screensaver (`Cmd + F`)** to turn your Mac into a cozy holiday window, 3 live languages (EN/UK/RU), optional Launch at Login (off by default), and optional GitHub Releases update checks.
 
 ---
 
