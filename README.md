@@ -10,7 +10,7 @@
 ![Size](https://img.shields.io/badge/Размер-1.83_MB-0f766e?style=flat-square)
 ![License](https://img.shields.io/badge/Лицензия-GNU_AGPLv3-15803d?style=flat-square)
 
-[**Скачать HolidayForest-1.0.dmg**](https://github.com/iceumbra-pro/HolidayForest/releases/download/v1.0/HolidayForest-1.0.dmg) | [**Официальный сайт**](https://iceumbra-pro.github.io) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
+[**Скачать HolidayForest-1.0.dmg**](https://github.com/iceumbra-pro/HolidayForest/releases/download/v1.0/HolidayForest-1.0.dmg) | [**Страница на сайте**](https://iceumbra-pro.github.io/holiday-forest/) | [**YouTube**](https://www.youtube.com/@iceumbra-pro)
 
 </div>
 
@@ -22,7 +22,7 @@
 
 Она подарит тёплое праздничное настроение **всей семье - и детям, и взрослым** - на Новый год, Рождество и в любой уютный вечер, когда хочется тихого снегопада, мерцания гирлянд и маленького чуда прямо на рабочем столе. Просто наблюдайте за лесной полянкой: здесь постоянно происходит своя сказочная жизнь, и внимательные зрители обязательно заметят милые секреты и сюрпризы в небе и среди ёлок!
 
-Программа написана на чистом нативном **Swift, SwiftUI, AppKit и ServiceManagement** (без Electron, рекламы, трекеров и телеметрии), собрана в формате **Universal Binary** (Apple Silicon M1/M2/M3/M4 на всех версиях и Intel до macOS 26 Tahoe, начиная с macOS 13 Ventura) и весит всего **1.83 МБ**. Исходный код полностью открыт под лицензией **GNU AGPLv3**.
+Программа написана на чистом нативном **Swift, SwiftUI, AppKit и ServiceManagement** (без Electron, рекламы, трекеров и телеметрии), собрана в формате **Universal Binary** (Apple Silicon (серия M): macOS 13 Ventura - 27 Golden Gate и выше; Intel: macOS 13 Ventura - 26 Tahoe) и весит всего **1.83 МБ**. Исходный код полностью открыт под лицензией **GNU AGPLv3**.
 
 ## Скриншоты
 
@@ -85,7 +85,7 @@ chmod +x build.sh
 
 **Holiday Forest (Праздничный лес)** is much more than a static or looping desktop background - it is a **free, open-source animated winter cartoon and fairy-tale live wallpaper / screensaver for macOS 13 Ventura and later**, filled with a **charming storyline, woodland characters, and playful easter eggs** that children and adults alike will love discovering during the holidays and all year round!
 
-Built purely with native **Swift, SwiftUI, AppKit, and ServiceManagement** (zero Electron, zero ads, zero trackers, zero telemetry), packed into a lightweight **1.83 MB Universal Binary** (Apple Silicon & Intel up to macOS 26 Tahoe), and released as open source under **GNU AGPLv3**.
+Built purely with native **Swift, SwiftUI, AppKit, and ServiceManagement** (zero Electron, zero ads, zero trackers, zero telemetry), packed into a lightweight **1.83 MB Universal Binary** (Apple Silicon (M-series): macOS 13 Ventura - 27 Golden Gate and later; Intel: macOS 13 Ventura - 26 Tahoe), and released as open source under **GNU AGPLv3**.
 
 - **A living winter story on your Mac:** watch a glowing decorated Christmas tree with layered snowfall as **Santa Claus & Rudolph's sleigh** arrive with gifts, followed by the **fox, wolf, boar, bear, and a cozy hare family** (Dad, Mom in a scarf, and their little daughter).
 - **Hidden surprises & easter eggs:** keep an eye on clear starry nights for **perching owls**, a **mysterious distant silhouette**, **slow blinking airplanes**, **vanishing glowing stars**, **independent shooting stars**, and **friendly UFO visitors** carrying playful holiday treats behind their round portholes!
@@ -97,7 +97,7 @@ Built purely with native **Swift, SwiftUI, AppKit, and ServiceManagement** (zero
 
 ## Поддержка и обратная связь
 
-- Официальный сайт: [iceumbra-pro.github.io](https://iceumbra-pro.github.io)
+- Страница на сайте: [iceumbra-pro.github.io/holiday-forest/](https://iceumbra-pro.github.io/holiday-forest/)
 - YouTube (обзоры и обновления): [@iceumbra-pro](https://www.youtube.com/@iceumbra-pro)
 - Почта (обратная связь и PayPal): `infiniti.enterprise@outlook.com` (копируется в один клик в окне настроек)
 - Сообщить об ошибке или предложить идею: [GitHub Issues](https://github.com/iceumbra-pro/HolidayForest/issues)
